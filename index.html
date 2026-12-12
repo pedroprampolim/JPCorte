@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>J. P. Corte Advocacia | 5 áreas de atuação, 10 frentes de trabalho</title>
+  <meta name="description" content="J. P. Corte Advocacia: Tributário e Patrimonial, Cível e Empresarial, Imobiliário, Digital e Trabalho. Atendimento presencial e on-line, mediante agendamento. OAB/SP 510.434.">
+  <meta property="og:title" content="J. P. Corte Advocacia">
+  <meta property="og:description" content="5 áreas de atuação e 10 frentes de trabalho, do consultivo ao contencioso.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F1ECE4">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 fill=%27%23F1ECE4%27/><polygon points=%2710,10 84,10 10,84%27 fill=%27%231E2B22%27/><polygon points=%2790,16 90,90 16,90%27 fill=%27%234B2416%27/></svg>" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300..500&display=swap" rel="stylesheet">
+  <style>
+/* =========================================================
+   J. P. Corte Advocacia — Landing page
+   Direção: o "corte" como princípio de composição.
+   Movimento só onde explica ou responde (ver notas por bloco).
+   ========================================================= */
+
+:root {
+  --green: #1E2B22;
+  --green-2: #27382D;
+  --green-3: #17211A;
+  --brown: #4B2416;
+  --brown-2: #6E3B26;
+  --cream: #F1ECE4;
+  --cream-2: #E8E1D6;
+  --paper: #F7F3ED;
+  --line: #DCD2C3;
+  --line-dark: rgba(241, 236, 228, .14);
+  --ink: #23231F;
+  --muted: #5C5850;
+  --sand: #C9A792;
+  --blush: #D3AE96;
+  --stone: #B9B1A5;
+
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+
+  --gutter: clamp(20px, 4vw, 56px);
+  --max: 1320px;
+  --header-h: 76px;
+
+  /* Curvas fortes: ease-out para entradas/respostas, ease-in-out para movimento em tela */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-h);
+  -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+/* Grão de papel: textura estática, sem custo de animação */
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 300; pointer-events: none; opacity: .06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; font-weight: 500; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+p:last-child { margin-bottom: 0; }
+em { font-style: italic; }
+button { font: inherit; color: inherit; }
+button, a, [role="tab"] { touch-action: manipulation; }
+
+.container { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px); }
+
+.skip {
+  position: absolute; left: 16px; top: -60px; z-index: 400;
+  background: var(--green); color: var(--cream); padding: 10px 16px; text-decoration: none;
+}
+.skip:focus { top: 16px; }
+
+:focus-visible { outline: 2px solid var(--brown-2); outline-offset: 3px; }
+.on-dark :focus-visible { outline-color: var(--blush); }
+
+/* ---------- Tipografia ---------- */
+.label {
+  font-size: 11.5px; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; color: var(--brown);
+}
+.on-dark .label { color: var(--sand); }
+
+.title {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(40px, 5.4vw, 80px); line-height: .98; letter-spacing: -.022em;
+  color: var(--green);
+}
+.title em { color: var(--brown); font-weight: 400; }
+.on-dark .title { color: var(--cream); }
+.on-dark .title em { color: var(--blush); }
+
+.statement {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(26px, 2.6vw, 38px); line-height: 1.24; letter-spacing: -.01em; color: var(--green);
+}
+.statement em { color: var(--brown); }
+
+.num { font-variant-numeric: tabular-nums lining-nums; }
+
+/* Cabeçalho de seção: § + rótulo à esquerda, título nas 9 colunas restantes */
+.sec { padding: clamp(96px, 12vw, 176px) 0; position: relative; }
+.sec--paper { background: var(--paper); }
+.sec--dark { background: var(--green); color: #D9D2C6; }
+
+.sec-head { align-items: start; margin-bottom: clamp(48px, 6vw, 88px); }
+.sec-head__meta { grid-column: 1 / 4; display: flex; align-items: baseline; gap: 14px; padding-top: .9em; margin: 0; }
+.sec-head__n { font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--brown); letter-spacing: 0; }
+.on-dark .sec-head__n { color: var(--blush); }
+.sec-head__title { grid-column: 4 / 13; }
+.sec-head__sub { grid-column: 4 / 10; margin-top: 28px; font-size: 18px; color: var(--muted); }
+.on-dark .sec-head__sub { color: var(--stone); }
+
+/* ---------- Links e botões ---------- */
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12.5px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--brown); text-decoration: none; padding-block: 8px;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 250ms var(--ease-out);
+}
+.link-arrow::after { content: "→"; transition: transform 200ms var(--ease-out); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
+  text-decoration: none; white-space: nowrap;
+  padding: 18px 28px; border: 1px solid transparent; border-radius: 1px; cursor: pointer;
+  user-select: none; -webkit-user-select: none;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 140ms var(--ease-out);
+}
+.btn:active { transform: scale(.97); }
+.btn .icon { width: 18px; height: 18px; flex-shrink: 0; }
+.btn__arrow { transition: transform 200ms var(--ease-out); }
+
+.btn--green { background: var(--green); color: var(--cream); }
+.btn--cream { background: var(--cream); color: var(--green); }
+.btn--ghost { background: transparent; color: var(--cream); border-color: rgba(241,236,228,.35); }
+.btn--small { padding: 12px 18px; font-size: 11.5px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .link-arrow:hover { background-size: 100% 1px; }
+  .link-arrow:hover::after { transform: translateX(4px); }
+  .btn--green:hover { background: var(--brown); }
+  .btn--cream:hover { background: #fff; }
+  .btn--ghost:hover { border-color: var(--cream); }
+  .btn:hover .btn__arrow { transform: translateX(3px); }
+}
+
+/* ---------- Cabeçalho ---------- */
+.header {
+  position: fixed; inset: 0 0 auto; z-index: 60; height: var(--header-h);
+  display: flex; align-items: center;
+  padding-top: env(safe-area-inset-top, 0px);
+  transition: background-color 300ms ease, box-shadow 300ms ease;
+}
+.header.is-scrolled {
+  background: rgba(241,236,228,.82);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  box-shadow: 0 1px 0 rgba(35,35,31,.08);
+}
+.header.is-scrolled.is-over-dark {
+  background: rgba(30,43,34,.84);
+  box-shadow: 0 1px 0 rgba(241,236,228,.08);
+}
+.header .brand, .header .nav a, .header .lang__btn, .header .lang { transition: color 300ms ease; }
+.header .brand__mark, .header .brand__divider, .header .burger span { transition: background-color 300ms ease; }
+.header.is-over-dark .brand, .header.is-over-dark .nav a { color: var(--cream); }
+.header.is-over-dark .brand__sub { color: var(--sand); }
+.header.is-over-dark .brand__divider { background: var(--sand); }
+.header.is-over-dark .brand__mark { --mark-a: #F1ECE4; --mark-b: #6E3B26; }
+.header.is-over-dark .lang, .header.is-over-dark .lang__btn { color: var(--stone); }
+.header.is-over-dark .lang__btn.is-active { color: var(--blush); }
+.header.is-over-dark .header__cta { background: var(--cream); color: var(--green); }
+.header.is-over-dark .burger span { background: var(--cream); }
+.header.is-over-dark .nav a::after { background: var(--blush); }
+body.menu-open .header.is-over-dark .brand, body.menu-open .header.is-over-dark .nav a { color: var(--green); }
+body.menu-open .header.is-over-dark .burger span { background: var(--green); }
+body.menu-open .header.is-over-dark .brand__mark { --mark-a: #1E2B22; --mark-b: #4B2416; }
+.header__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+
+.brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--green); }
+.brand__mark { width: 32px; height: 32px; flex-shrink: 0; }
+.brand__divider { width: 1px; height: 32px; background: var(--brown); }
+.brand__text { display: flex; flex-direction: column; line-height: 1; }
+.brand__name { font-family: var(--serif); font-size: 21px; font-weight: 500; letter-spacing: .08em; }
+.brand__sub { font-size: 9.5px; letter-spacing: .5em; color: var(--brown); margin-top: 6px; }
+
+.nav { display: flex; gap: 28px; }
+.nav a { font-size: 14px; font-weight: 400; text-decoration: none; color: var(--ink); position: relative; padding-block: 6px; }
+.nav a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--brown); transform: scaleX(0); transform-origin: left;
+  transition: transform 250ms var(--ease-out);
+}
+.nav a.is-current::after { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) { .nav a:hover::after { transform: scaleX(1); } }
+
+.header__actions { display: flex; align-items: center; gap: 20px; }
+.lang { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.lang__btn {
+  background: none; border: 0; padding: 6px 2px; cursor: pointer;
+  font: 500 11.5px/1 var(--sans); letter-spacing: .16em; color: var(--muted);
+}
+.lang__btn.is-active { color: var(--brown); text-decoration: underline; text-underline-offset: 5px; }
+
+.burger { display: none; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; position: relative; margin-right: -10px; }
+.burger span {
+  position: absolute; left: 11px; right: 11px; height: 1.5px; background: var(--green);
+  transition: transform 300ms var(--ease-in-out), top 300ms var(--ease-in-out);
+}
+.burger span:first-child { top: 17px; }
+.burger span:last-child { top: 25px; }
+.burger[aria-expanded="true"] span:first-child { top: 21px; transform: rotate(45deg); }
+.burger[aria-expanded="true"] span:last-child { top: 21px; transform: rotate(-45deg); }
+
+/* ---------- Índice lateral (orientação, sem animação) ---------- */
+.rail {
+  position: fixed; left: 20px; bottom: 32px; z-index: 40;
+  display: none; align-items: center; gap: 14px;
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-size: 10.5px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; color: var(--muted);
+  opacity: 0; transition: opacity 200ms ease, color 200ms ease;
+  pointer-events: none;
+}
+.rail.is-visible { opacity: 1; }
+.rail.is-dark { color: var(--stone); }
+.rail__n { font-family: var(--serif); font-style: italic; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--brown); }
+.rail.is-dark .rail__n { color: var(--blush); }
+.rail__bar { width: 1px; height: 56px; background: currentColor; opacity: .35; position: relative; }
+@media (min-width: 1200px) { .rail { display: flex; } }
+
+/* ---------- Hero: o corte em escala de página ----------
+   Duas camadas idênticas no mesmo grid. A de cima recebe o campo
+   marrom e é recortada pela diagonal: o que ela cruza muda de cor. */
+.hero {
+  /* Campo: P4 → P1 é o corte; P2 e P3 formam a borda de trás.
+     Na abertura, P2/P3 saem de cima do corte e varrem até o canto, paralelos a ele.
+     Desktop: triângulo (P2 = P3 = canto). Mobile: faixa inclinada. */
+  --p1y: 24%;
+  --p3x: 100%;
+  --p3y: 100%;
+  --p4x: 42%;
+  --p4y: 100%;
+  position: relative; display: grid; overflow: hidden;
+  min-height: 100svh;
+}
+.hero__layer { grid-area: 1 / 1; display: flex; }
+.hero__layer--cut {
+  background: var(--brown); color: var(--cream); pointer-events: none;
+  clip-path: polygon(100% var(--p1y), 100% 100%, var(--p3x) var(--p3y), var(--p4x) var(--p4y));
+}
+.hero__inner {
+  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px);
+  grid-template-rows: auto 1fr auto;
+  padding-top: calc(var(--header-h) + clamp(32px, 6vh, 72px));
+  padding-bottom: clamp(32px, 6vh, 64px);
+  min-height: 100%;
+}
+.hero__eyebrow { grid-column: 1 / -1; grid-row: 1; margin: 0; }
+.hero__title {
+  grid-column: 1 / -1; grid-row: 2; align-self: center;
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(52px, 9.4vw, 152px); line-height: .9; letter-spacing: -.03em;
+  color: var(--green); margin: 40px 0 48px;
+  max-width: 11.5em;
+}
+.hero__title em { color: var(--brown); font-weight: 400; letter-spacing: -.02em; }
+.hero__foot { grid-column: 1 / 6; grid-row: 3; align-self: end; }
+.hero__lead { font-size: 18px; color: var(--muted); max-width: 30em; margin-bottom: 32px; }
+.hero__ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.hero__stats {
+  grid-column: 8 / 13; grid-row: 3; align-self: end; justify-self: end;
+  display: flex; gap: clamp(28px, 4vw, 64px); margin: 0;
+}
+.stat { display: flex; flex-direction: column; gap: 6px; }
+.stat__num { font-family: var(--serif); font-style: italic; font-size: clamp(56px, 6vw, 88px); line-height: .8; color: var(--brown); }
+.stat__label { font-size: 11.5px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+
+/* Variações da camada recortada (sobre o marrom) */
+.hero__layer--cut .label { color: var(--blush); }
+.hero__layer--cut .hero__title { color: var(--cream); }
+.hero__layer--cut .hero__title em { color: var(--blush); }
+.hero__layer--cut .hero__lead { color: #DCC9BC; }
+.hero__layer--cut .btn--green { background: var(--cream); color: var(--brown); }
+.hero__layer--cut .link-arrow { color: var(--cream); }
+.hero__layer--cut .stat__num { color: var(--cream); }
+.hero__layer--cut .stat__label { color: #DCC9BC; }
+
+.hero__probe { position: absolute; width: 0; height: 0; visibility: hidden; pointer-events: none; }
+.hero__probe--a { left: var(--p4x); top: var(--p4y); }
+.hero__probe--b { left: 100%; top: var(--p1y); }
+.hero__line {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible;
+  clip-path: inset(0 0 0 0);
+}
+.hero__line line { stroke: var(--brown); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+
+/* Entrada do hero: acontece uma vez por visita.
+   Título (lead) sobe da máscara linha a linha; texto de apoio só desliza 10px;
+   o traço do corte sobe da base à borda e, ao terminar, o campo se abre. */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .06em .12em; margin: 0 -.06em -.12em; }
+.w__i { display: inline-block; }
+.nw { white-space: nowrap; }
+
+.js .hero:not(.is-playing) [data-enter],
+.js .hero:not(.is-playing) .hero__title { opacity: 0; }
+.js .hero:not(.is-playing) .hero__line { clip-path: inset(0 calc(100% - var(--p4x)) 0 var(--p4x)); }
+.js .hero:not(.is-played) .hero__layer--cut {
+  clip-path: polygon(100% var(--p1y), 100% var(--p1y), var(--p4x) var(--p4y), var(--p4x) var(--p4y));
+}
+.hero__line { transition: clip-path 800ms var(--ease-in-out) 520ms; }
+.hero__layer--cut { transition: clip-path 800ms var(--ease-out); }
+.hero.is-played .hero__layer--cut { transition-delay: 1150ms; }
+.hero.is-settled .hero__layer--cut { transition: clip-path 400ms var(--ease-in-out); }
+
+.hero.is-playing .w__i { animation: word-rise 1000ms var(--ease-out) both; animation-delay: var(--d, 0ms); }
+.hero.is-playing [data-enter] { animation: rise 800ms var(--ease-out) both; animation-delay: var(--d, 0ms); }
+.hero.is-playing [data-enter="fade"] { animation-name: fade; }
+
+@keyframes word-rise { from { transform: translateY(106%); } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes fade { from { opacity: 0; } }
+
+/* ---------- § 01 O escritório ---------- */
+.office__body { grid-column: 4 / 13; }
+.office__statement { max-width: 24em; margin-bottom: 32px; }
+.office__p { color: var(--muted); max-width: 34em; margin-left: auto; margin-right: clamp(0px, 8vw, 120px); }
+
+.principles {
+  list-style: none; margin: clamp(64px, 8vw, 112px) 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px);
+}
+.principles li { padding-top: 24px; border-top: 1px solid var(--line); }
+.principles__n { display: block; font-family: var(--serif); font-style: italic; color: var(--brown); font-size: 20px; margin-bottom: 36px; }
+.principles h3 { font-family: var(--serif); font-size: 30px; line-height: 1.05; color: var(--green); margin-bottom: 10px; letter-spacing: -.01em; }
+.principles p { font-size: 15px; font-weight: 400; color: var(--muted); max-width: 22em; }
+
+/* ---------- § 02 O símbolo (explicação interativa) ---------- */
+.symbol { align-items: center; }
+.symbol__art { grid-column: 1 / 6; position: sticky; top: calc(var(--header-h) + 48px); align-self: start; }
+.symbol__content { grid-column: 7 / 13; }
+.symbol__lead { font-family: var(--serif); font-style: italic; font-size: clamp(22px, 2vw, 28px); line-height: 1.3; color: #CDBFB1; margin: 28px 0 0; }
+.symbol__hint { font-size: 13px; font-weight: 400; color: #8E877C; margin: 14px 0 40px; }
+
+.sym { width: 100%; max-width: 440px; aspect-ratio: 1; }
+.sym svg { width: 100%; height: 100%; overflow: visible; }
+.sym__a { fill: var(--cream); }
+.sym__b { fill: var(--brown-2); }
+.sym__a, .sym__b { transition: transform 500ms var(--ease-in-out), opacity 250ms ease; }
+.sym__draw {
+  fill: none; stroke: var(--blush); stroke-width: .45; stroke-linecap: square;
+  stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0;
+  transition: stroke-dashoffset 700ms var(--ease-in-out), opacity 200ms ease;
+}
+.sym[data-state="corte"] .sym__cut,
+.sym[data-state="quadrado"] .sym__sq,
+.sym[data-state="subida"] .sym__rise { stroke-dashoffset: 0; opacity: 1; }
+.sym[data-state="corte"] :is(.sym__a, .sym__b),
+.sym[data-state="subida"] :is(.sym__a, .sym__b) { opacity: .4; }
+.sym[data-state="quadrado"] :is(.sym__a, .sym__b) { opacity: .75; }
+.sym[data-state="partes"] .sym__a { transform: translate(-5px, -5px); }
+.sym[data-state="partes"] .sym__b { transform: translate(5px, 5px); }
+
+.sym-list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line-dark); }
+.sym-item {
+  display: grid; grid-template-columns: 44px 1fr; width: 100%; text-align: left;
+  background: none; border: 0; border-top: 1px solid var(--line-dark);
+  padding: 24px 0; cursor: pointer; user-select: none; -webkit-user-select: none;
+}
+.sym-item__n { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--sand); padding-top: 4px; }
+.sym-item__t { display: block; font-family: var(--serif); font-size: clamp(26px, 2.2vw, 32px); line-height: 1.1; color: var(--cream); margin-bottom: 8px; transition: color 200ms ease; }
+.sym-item__d { display: block; font-size: 15px; font-weight: 300; color: var(--stone); max-width: 30em; }
+.sym-item[aria-pressed="true"] .sym-item__t { color: var(--blush); }
+@media (hover: hover) and (pointer: fine) { .sym-item:hover .sym-item__t { color: var(--blush); } }
+
+/* ---------- § 03 Áreas ----------
+   Indicador por recorte: uma cópia "ativa" da lista é recortada sobre a aba
+   selecionada. Texto e fundo mudam juntos, num único movimento. */
+.areas { align-items: start; }
+.areas__nav { grid-column: 1 / 5; }
+.areas__scroller { position: relative; }
+.areas__track { position: relative; display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.areas__tab {
+  display: flex; align-items: baseline; gap: 18px; width: 100%; text-align: left;
+  background: none; border: 0; border-bottom: 1px solid var(--line); margin: 0;
+  padding: 22px 16px; cursor: pointer; user-select: none; -webkit-user-select: none;
+  font: 500 23px/1.2 var(--serif); color: var(--muted);
+  transition: color 200ms ease;
+}
+.areas__tab:focus-visible { outline-offset: -2px; }
+.areas__num { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--brown); min-width: 24px; }
+@media (hover: hover) and (pointer: fine) { button.areas__tab:hover { color: var(--green); } }
+
+.areas__active {
+  position: absolute; inset: 0; display: flex; flex-direction: inherit; pointer-events: none;
+  background: var(--green);
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 280ms var(--ease-in-out);
+}
+.areas__active .areas__tab { color: var(--cream); border-bottom-color: transparent; }
+.areas__active .areas__num { color: var(--blush); }
+.areas__track:has(button:focus-visible) .areas__active .areas__tab { box-shadow: inset 0 0 0 2px var(--blush); }
+.areas[data-instant] .areas__active,
+.areas[data-instant] .panel { transition-duration: 0ms !important; transition-delay: 0ms !important; }
+
+.areas__panels { grid-column: 6 / 13; position: relative; background: var(--paper); border: 1px solid var(--line); padding: clamp(32px, 4.5vw, 64px); overflow: hidden; }
+.js .areas__panels { display: grid; }
+.js .panel { grid-area: 1 / 1; }
+.panel { position: relative; }
+
+/* Troca de painel: crossfade com 6px e um leve blur; a saída é mais rápida que a entrada */
+.js .panel {
+  opacity: 0; visibility: hidden; transform: translateY(6px); filter: blur(2px);
+  transition: opacity 150ms ease, transform 150ms ease, filter 150ms ease, visibility 0s linear 150ms;
+}
+.js .panel.is-active {
+  opacity: 1; visibility: visible; transform: none; filter: none;
+  transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out), filter 260ms var(--ease-out), visibility 0s;
+}
+.panel__big {
+  position: absolute; right: -6px; top: -40px; z-index: 0; pointer-events: none;
+  font-family: var(--serif); font-style: italic; font-size: clamp(140px, 14vw, 210px); line-height: 1; color: var(--cream-2);
+}
+.panel__title { position: relative; font-family: var(--serif); font-size: clamp(34px, 3.4vw, 50px); color: var(--green); line-height: 1.02; letter-spacing: -.015em; margin-bottom: 18px; max-width: 12em; }
+.panel__desc { position: relative; font-size: 18px; color: var(--muted); max-width: 30em; margin-bottom: 40px; }
+.fronts { list-style: none; margin: 0; padding: 0; position: relative; }
+.fronts li { display: grid; grid-template-columns: 56px 1fr; padding: 26px 0; border-top: 1px solid var(--line); }
+.fronts__n { font-size: 12.5px; letter-spacing: .08em; color: var(--brown); font-weight: 500; padding-top: 8px; }
+.fronts h4 { font-family: var(--serif); font-size: 26px; line-height: 1.15; color: var(--green); margin-bottom: 6px; }
+.fronts p { font-size: 15.5px; font-weight: 400; color: var(--muted); max-width: 34em; }
+
+/* ---------- § 04 Para quem ---------- */
+.who { display: grid; grid-template-columns: 1fr 1fr; }
+.who__col { padding: clamp(36px, 5vw, 72px); background: var(--cream); border: 1px solid var(--line); }
+.who__col--dark {
+  background: var(--green); border-color: var(--green); color: #D9D2C6;
+  clip-path: polygon(56px 0, 100% 0, 100% 100%, 0 100%, 0 56px);
+}
+.who__col h3 { font-family: var(--serif); font-size: clamp(32px, 3vw, 44px); line-height: 1.04; letter-spacing: -.015em; color: var(--green); margin: 18px 0 36px; }
+.who__col--dark h3 { color: var(--cream); }
+.who__col ul { list-style: none; margin: 0; padding: 0; }
+.who__col li { position: relative; padding: 16px 0 16px 30px; border-top: 1px solid var(--line); font-size: 16px; font-weight: 400; }
+.who__col--dark li { border-color: var(--line-dark); font-weight: 300; }
+.who__col li::before {
+  content: ""; position: absolute; left: 0; top: 25px; width: 11px; height: 11px;
+  background: linear-gradient(135deg, var(--green) 0 44%, transparent 44% 56%, var(--brown) 56%);
+}
+.who__col--dark li::before { background: linear-gradient(135deg, var(--cream) 0 44%, transparent 44% 56%, var(--sand) 56%); }
+
+/* ---------- § 05 Atendimento ---------- */
+.steps { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px); }
+.steps__rule { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--line); }
+.steps__rule i {
+  position: absolute; inset: 0; background: var(--brown);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 1400ms var(--ease-in-out);
+}
+.steps.is-drawn .steps__rule i { transform: scaleX(1); }
+.steps__item { position: relative; padding-top: 40px; }
+.steps__item::before {
+  content: ""; position: absolute; left: 0; top: -5px; width: 11px; height: 11px;
+  background: linear-gradient(135deg, var(--green) 0 44%, var(--cream) 44% 56%, var(--brown) 56%);
+}
+.steps__n { display: block; font-family: var(--serif); font-style: italic; font-size: clamp(48px, 4.4vw, 64px); color: var(--brown); line-height: 1; margin-bottom: 28px; }
+.steps__item h3 { font-family: var(--serif); font-size: 28px; line-height: 1.1; color: var(--green); margin-bottom: 12px; }
+.steps__item p { font-size: 15.5px; font-weight: 400; color: var(--muted); max-width: 22em; }
+
+/* ---------- § 06 Equipe ---------- */
+.team { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px); }
+.person { margin: 0; }
+.person:nth-child(1) { grid-column: 4 / 8; }
+.person:nth-child(2) { grid-column: 9 / 13; }
+.person__photo {
+  aspect-ratio: 4 / 5; display: grid; place-items: center; position: relative; overflow: hidden; margin-bottom: 24px;
+  background: linear-gradient(to bottom right, var(--green) calc(50% - 2px), var(--cream) calc(50% - 2px) calc(50% + 2px), var(--brown) calc(50% + 2px));
+}
+.person__photo { place-items: start; }
+.person__photo span { font-family: var(--serif); font-style: italic; font-size: clamp(30px, 2.6vw, 40px); letter-spacing: .06em; color: var(--cream); position: relative; padding: clamp(18px, 2vw, 28px); line-height: 1; }
+.person__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.person h3 { font-family: var(--serif); font-size: clamp(28px, 2.4vw, 34px); color: var(--green); line-height: 1.1; letter-spacing: -.01em; margin-bottom: 10px; }
+.person__meta { display: flex; justify-content: space-between; gap: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; }
+.person__oab { letter-spacing: .14em; color: var(--brown); font-weight: 500; margin: 0; }
+.person__role { color: var(--muted); margin: 0; }
+
+/* ---------- § 07 Notas de Corte ---------- */
+.notes { align-items: center; }
+.notes__text { grid-column: 1 / 6; }
+.notes__text .title { margin: 22px 0 28px; }
+.notes__p { color: var(--muted); max-width: 28em; margin-bottom: 28px; }
+.notes__card { grid-column: 7 / 13; }
+
+/* Virada do cartão: movimento em tela, ease-in-out; raro, então pode durar mais */
+.note { perspective: 1800px; max-width: 540px; margin-left: auto; }
+.note__inner { position: relative; display: grid; transform-style: preserve-3d; transition: transform 800ms var(--ease-in-out); }
+.note.is-flipped .note__inner { transform: rotateY(180deg); }
+.note__face {
+  grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: var(--paper); border: 1px solid var(--line);
+  padding: 44px 44px 0; display: flex; flex-direction: column; min-height: 560px;
+  box-shadow: 0 1px 1px rgba(30,43,34,.04), 0 12px 24px -12px rgba(30,43,34,.12), 0 48px 80px -48px rgba(30,43,34,.35);
+}
+.note__back { transform: rotateY(180deg); }
+.note__top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: auto; }
+.note__mark { width: 64px; height: 64px; }
+.note__num { text-align: right; font-size: 10px; letter-spacing: .28em; text-transform: uppercase; color: var(--brown); font-weight: 500; margin: 0; }
+.note__num em { display: block; font-family: var(--serif); font-size: 24px; letter-spacing: 0; text-transform: none; margin-top: 2px; }
+.note__q { font-family: var(--serif); font-size: clamp(32px, 3vw, 42px); line-height: 1.06; letter-spacing: -.01em; color: var(--green); margin: 48px 0 18px; }
+.note__q em { color: var(--brown); font-weight: 400; }
+.note__rule { display: block; width: 56px; height: 1px; background: var(--brown); margin-bottom: 18px; }
+.note__small { font-size: 15.5px; font-weight: 400; color: var(--muted); }
+.note__legal { font-size: 12px; color: var(--muted); margin-top: 14px; }
+.note__legal span { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--brown); font-weight: 500; margin-right: 8px; }
+.note__btn {
+  margin: 40px -44px 0; padding: 22px 44px; background: var(--green); color: var(--cream); border: 0; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  font: 400 20px/1 var(--serif); text-align: left; user-select: none; -webkit-user-select: none;
+  transition: background-color 200ms ease;
+}
+.note__btn:active { background: var(--green-2); }
+.note__btn span[aria-hidden] { transition: transform 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .note__btn:hover span[aria-hidden] { transform: translateX(5px); }
+  .note__back .note__btn:hover span[aria-hidden] { transform: translateX(-5px); }
+}
+
+/* ---------- § 08 FAQ ---------- */
+.faq__list { grid-column: 4 / 13; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  list-style: none; cursor: pointer; position: relative; display: grid; grid-template-columns: 56px 1fr 32px; align-items: baseline;
+  padding: 28px 0; font-family: var(--serif); font-size: clamp(23px, 2vw, 28px); font-weight: 500; line-height: 1.2; color: var(--green);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq__n { font-style: italic; font-size: 17px; color: var(--brown); font-weight: 400; }
+.faq__icon { position: relative; width: 16px; height: 16px; justify-self: end; align-self: center; }
+.faq__icon::before, .faq__icon::after {
+  content: ""; position: absolute; left: 0; top: 50%; width: 16px; height: 1px; background: var(--brown);
+  transition: transform 250ms var(--ease-out);
+}
+.faq__icon::after { transform: rotate(90deg); }
+.faq details[open] .faq__icon::after { transform: rotate(0deg); }
+.faq__a { padding: 0 32px 30px 56px; color: var(--muted); max-width: 46em; }
+
+/* Acordeão: altura animada só onde o navegador interpola "auto" */
+@supports (interpolate-size: allow-keywords) {
+  .faq details { interpolate-size: allow-keywords; }
+  .faq details::details-content {
+    block-size: 0; overflow: clip;
+    transition: block-size 220ms var(--ease-out), content-visibility 220ms allow-discrete;
+  }
+  .faq details[open]::details-content { block-size: auto; transition-duration: 300ms; }
+}
+
+/* ---------- § 09 Contato ---------- */
+.contact__title { grid-column: 1 / 13; font-size: clamp(48px, 7.6vw, 124px); line-height: .92; letter-spacing: -.03em; margin: 24px 0 clamp(56px, 7vw, 96px); max-width: 12em; }
+.contact__info { grid-column: 1 / 6; }
+.contact__lead { font-size: 18px; color: var(--stone); margin-bottom: 32px; }
+.contact__list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line-dark); }
+.crow {
+  display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 6px 16px;
+  padding: 22px 0; border-top: 1px solid var(--line-dark); text-decoration: none;
+}
+.crow__k { grid-column: 1 / -1; font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: var(--sand); font-weight: 500; }
+.crow__v { font-family: var(--serif); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.1; color: var(--cream); overflow-wrap: anywhere; }
+.crow__arrow { font-size: 18px; color: var(--sand); transition: transform 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .crow:hover .crow__v { color: var(--blush); }
+  .crow:hover .crow__arrow { transform: translate(3px, -3px); }
+}
+
+.form { grid-column: 7 / 13; background: var(--green-2); border: 1px solid rgba(241,236,228,.1); padding: clamp(28px, 3.5vw, 48px); }
+.form__title { font-family: var(--serif); font-size: 28px; line-height: 1.15; color: var(--cream); margin-bottom: 32px; }
+.field { display: block; margin-bottom: 24px; }
+.field > span { display: block; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--sand); margin-bottom: 8px; font-weight: 500; }
+.field input, .field select, .field textarea {
+  width: 100%; background: transparent; border: 0; border-bottom: 1px solid rgba(241,236,228,.28);
+  color: var(--cream); font: 300 17px/1.5 var(--sans); padding: 8px 0; border-radius: 0;
+  transition: border-color 200ms ease;
+}
+.field select { appearance: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23C9A792'/%3E%3C/svg%3E") no-repeat right 4px center; cursor: pointer; }
+.field select option { color: var(--ink); }
+.field textarea { resize: vertical; min-height: 104px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--cream); box-shadow: 0 1px 0 var(--cream); }
+.field [aria-invalid="true"] { border-color: #E8B9A3; }
+.form__error { color: #E8B9A3; font-size: 14px; }
+.form__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.form__note { font-size: 13px; color: #A49D91; margin-top: 20px; }
+
+/* ---------- Rodapé ---------- */
+.footer { background: var(--green-3); color: #A49D91; padding: clamp(64px, 8vw, 104px) 0 calc(28px + env(safe-area-inset-bottom, 0px)); font-size: 14px; overflow: hidden; }
+.footer__top { align-items: start; row-gap: 32px; }
+.footer__brand { grid-column: 1 / 5; display: flex; gap: 16px; align-items: flex-start; }
+.footer__brand .brand__mark { --mark-a: #F1ECE4; --mark-b: #6E3B26; width: 36px; height: 36px; }
+.footer__name { font-family: var(--serif); font-size: 22px; color: var(--cream); margin-bottom: 6px; }
+.footer__oab { font-size: 12.5px; letter-spacing: .06em; line-height: 1.8; }
+.footer__disclaimer { grid-column: 6 / 10; font-size: 12.5px; }
+.footer__top-link { grid-column: 11 / 13; justify-self: end; color: var(--sand); }
+.footer__word {
+  font-family: var(--serif); font-weight: 500; font-size: clamp(72px, 25.4vw, 364px); line-height: .78; letter-spacing: -.045em;
+  white-space: nowrap; user-select: none;
+  /* com background-clip: text, o que sai da caixa fica invisível: o padding dá espaço
+     à perna do J (abaixo da linha de base) e aos acentos; as margens negativas o compensam */
+  padding: .12em .04em .26em; margin: calc(clamp(56px, 8vw, 112px) - .12em) -.04em 12px;
+  /* o mesmo corte, tom sobre tom */
+  background: linear-gradient(to bottom right, #26342B 50%, #3A2419 50%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.footer__bottom { display: flex; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid rgba(241,236,228,.08); font-size: 12.5px; }
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-float {
+  position: fixed; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 50;
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--green); color: var(--cream);
+  box-shadow: 0 0 0 1px rgba(241,236,228,.18), 0 12px 32px -12px rgba(0,0,0,.5);
+  opacity: 0; transform: translateY(12px) scale(.96); pointer-events: none;
+  transition: opacity 250ms var(--ease-out), transform 250ms var(--ease-out), background-color 200ms ease;
+}
+.wa-float svg { width: 26px; height: 26px; }
+.wa-float.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.wa-float:active { transform: scale(.96); }
+@media (hover: hover) and (pointer: fine) { .wa-float:hover { background: var(--brown); } }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1080px) {
+  .nav { gap: 22px; }
+  .header__cta { display: none; }
+  .areas__nav, .areas__panels { grid-column: 1 / -1; }
+  .areas__nav { margin-bottom: 24px; }
+  .areas__scroller { overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+  .areas__scroller::-webkit-scrollbar { display: none; }
+  .areas__track { flex-direction: row; width: max-content; border-top: 0; border-bottom: 1px solid var(--line); }
+  .areas__tab { width: auto; border-bottom: 0; padding: 14px 18px; font-size: 19px; white-space: nowrap; }
+  .steps { grid-template-columns: 1fr 1fr; row-gap: 56px; }
+  .steps__rule { display: none; }
+  .steps__item { border-top: 1px solid var(--line); }
+  .principles { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .footer__disclaimer { grid-column: 6 / 13; }
+  .footer__top-link { grid-column: 1 / -1; justify-self: start; }
+}
+
+@media (max-width: 900px) {
+  :root { --header-h: 68px; }
+  .burger { display: block; }
+  .nav {
+    position: fixed; inset: 0; z-index: -1;
+    flex-direction: column; justify-content: center; gap: 4px; padding: 0 var(--gutter);
+    background: var(--cream);
+    opacity: 0; visibility: hidden; transition: opacity 250ms ease, visibility 0s linear 250ms;
+  }
+  .nav a { font-family: var(--serif); font-size: 38px; line-height: 1.25; color: var(--green); }
+  .nav a::after { display: none; }
+  .nav.is-open { opacity: 1; visibility: visible; transition: opacity 250ms ease, visibility 0s; }
+  body.menu-open { overflow: hidden; }
+
+  .sec-head__meta, .sec-head__title, .sec-head__sub,
+  .office__body, .symbol__art, .symbol__content, .notes__text, .notes__card,
+  .faq__list, .contact__info, .form, .footer__brand, .footer__disclaimer { grid-column: 1 / -1; }
+  .sec-head__meta { padding-top: 0; margin-bottom: 20px; }
+  .office__p { margin: 0; }
+
+  .hero { --p1y: calc(100% - 260px); --p3x: 0%; --p3y: 100%; --p4x: 0%; --p4y: calc(100% - 170px); min-height: 0; }
+  .hero__title { margin: 28px 0 32px; }
+  .hero__foot { grid-column: 1 / -1; }
+  .hero__stats { grid-column: 1 / -1; grid-row: 4; justify-self: start; margin-top: 150px; }
+
+  .symbol__art { position: static; margin-bottom: 40px; }
+  .sym { max-width: 200px; }
+  .who { grid-template-columns: 1fr; }
+  .who__col--dark { margin-top: -1px; }
+  .team { row-gap: 56px; }
+  .person:nth-child(1) { grid-column: 1 / 7; }
+  .person:nth-child(2) { grid-column: 7 / 13; }
+  .notes__card { margin-top: 48px; }
+  .note { margin-inline: auto; }
+  .form { margin-top: 56px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .brand__name { font-size: 19px; }
+  .brand__mark, .brand__divider { height: 28px; }
+  .brand__mark { width: 28px; }
+  .brand__sub { letter-spacing: .44em; }
+  .hero__title { font-size: clamp(52px, 16vw, 68px); }
+  .hero__lead { font-size: 17px; }
+  .hero__stats { gap: 28px; }
+  .stat__num { font-size: 56px; }
+  .principles { grid-template-columns: 1fr; }
+  .principles__n { margin-bottom: 12px; }
+  .areas__panels { padding: 32px 22px; }
+  .fronts li { grid-template-columns: 44px 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .who__col { padding: 32px 24px; }
+  .who__col--dark { clip-path: polygon(36px 0, 100% 0, 100% 100%, 0 100%, 0 36px); }
+  .person:nth-child(1), .person:nth-child(2) { grid-column: 1 / -1; margin-top: 0; }
+  .person__photo { aspect-ratio: 5 / 4; }
+  .note__face { padding: 32px 26px 0; min-height: 500px; }
+  .note__btn { margin: 32px -26px 0; padding: 20px 26px; }
+  .faq summary { grid-template-columns: 40px 1fr 24px; }
+  .faq__a { padding: 0 0 28px 40px; }
+  .form__actions .btn { flex: 1 1 100%; }
+  .footer__bottom { flex-direction: column; }
+}
+
+@media (max-width: 480px) {
+  .hero { --p1y: calc(100% - 330px); }
+}
+
+/* Movimento reduzido: sem deslocamentos; mantém só opacidade, curta e simultânea */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero.is-playing .w__i, .hero.is-playing [data-enter] { animation: fade 300ms ease both; animation-delay: 0ms; }
+  .hero__line, .hero__layer--cut, .hero.is-played .hero__layer--cut { transition: none; }
+  .js .panel, .js .panel.is-active { transform: none; filter: none; }
+  .areas__active, .sym__a, .sym__b, .steps__rule i, .note__inner, .burger span { transition-duration: 0ms; }
+  .sym[data-state="partes"] .sym__a, .sym[data-state="partes"] .sym__b { transform: none; }
+  .sym__draw { transition: opacity 200ms ease; stroke-dashoffset: 0; }
+  .wa-float { transform: none; }
+  .btn:active, .wa-float:active { transform: none; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .header.is-scrolled { background: var(--cream); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+
+/* backdrop-filter cria um novo bloco de contenção para elementos fixos: desliga com o menu aberto */
+body.menu-open .header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--cream); }
+  </style>
+</head>
+<body>
+
+  <!-- Símbolo reutilizável -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="mark" viewBox="0 0 100 100">
+        <polygon points="0,0 92,0 0,92" fill="var(--mark-a, #1E2B22)"/>
+        <polygon points="100,8 100,100 8,100" fill="var(--mark-b, #4B2416)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <!-- ===== Cabeçalho ===== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="J. P. Corte Advocacia, início" data-i18n-aria="aria.home">
+        <svg class="brand__mark"><use href="#mark"/></svg>
+        <span class="brand__divider"></span>
+        <span class="brand__text">
+          <span class="brand__name">J. P. CORTE</span>
+          <span class="brand__sub">ADVOCACIA</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal" data-i18n-aria="aria.nav">
+        <a href="#escritorio" data-i18n="nav.office">O escritório</a>
+        <a href="#areas" data-i18n="nav.areas">Áreas</a>
+        <a href="#atendimento" data-i18n="nav.how">Atendimento</a>
+        <a href="#equipe" data-i18n="nav.team">Equipe</a>
+        <a href="#notas" data-i18n="nav.notes">Notas de Corte</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang__btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--small btn--green header__cta" data-wa href="https://wa.me/5519978280024" target="_blank" rel="noopener" data-i18n="cta.short">Agendar conversa</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Índice lateral -->
+  <div class="rail" id="rail" aria-hidden="true">
+    <span class="rail__n num" id="rail-n">§ 01</span>
+    <span class="rail__bar"></span>
+    <span class="rail__label" id="rail-label">O escritório</span>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__layer hero__layer--base">
+        <div class="container hero__inner">
+          <p class="hero__eyebrow label" data-enter="fade" style="--d:0ms" data-i18n="hero.eyebrow">Advocacia · Consultivo e contencioso</p>
+          <h1 class="hero__title" id="hero-title" data-i18n="hero.title">Direito com <em>clareza</em>, para decidir com segurança.</h1>
+
+          <div class="hero__foot">
+            <p class="hero__lead" data-enter style="--d:460ms" data-i18n="hero.lead">Orientação jurídica técnica e próxima para pessoas, famílias e empresas, da prevenção de riscos à condução de processos. Atendimento presencial e on-line, mediante agendamento.</p>
+            <div class="hero__ctas" data-enter style="--d:560ms">
+              <a class="btn btn--green" data-wa href="https://wa.me/5519978280024" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+                <span data-i18n="cta.whatsapp">Conversar pelo WhatsApp</span>
+              </a>
+              <a class="link-arrow" href="#areas" data-i18n="hero.secondary">Conhecer as áreas</a>
+            </div>
+          </div>
+
+          <dl class="hero__stats" data-enter="fade" style="--d:1350ms">
+            <div class="stat">
+              <dt class="stat__label" data-i18n="hero.stat1">áreas de atuação</dt>
+              <dd class="stat__num num" style="margin:0;order:-1">5</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label" data-i18n="hero.stat2">frentes de trabalho</dt>
+              <dd class="stat__num num" style="margin:0;order:-1">10</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <!-- Camada recortada: preenchida com uma cópia do conteúdo acima (somente visual) -->
+      <div class="hero__layer hero__layer--cut" aria-hidden="true" inert></div>
+      <span class="hero__probe hero__probe--a"></span><span class="hero__probe hero__probe--b"></span>
+      <svg class="hero__line" aria-hidden="true"><line/></svg>
+    </section>
+
+    <!-- ===== § 01 O escritório ===== -->
+    <section class="sec" id="escritorio" data-n="01">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 01</span><span class="label" data-i18n="office.eyebrow">O escritório</span></p>
+          <h2 class="title sec-head__title" data-i18n="office.title">Uma advocacia feita para <em>prevenir</em> e, quando preciso, <em>resolver</em>.</h2>
+        </header>
+
+        <div class="grid">
+          <div class="office__body">
+            <p class="statement office__statement" data-i18n="office.p1">A J. P. Corte Advocacia atua em cinco áreas do Direito, com dez frentes de trabalho, oferecendo soluções jurídicas estratégicas tanto na prevenção quanto na resolução de conflitos.</p>
+            <p class="office__p" data-i18n="office.p2">Nosso compromisso é oferecer orientação jurídica segura, técnica e alinhada às necessidades de cada cliente, com linguagem clara e acompanhamento próximo em cada etapa.</p>
+          </div>
+        </div>
+
+        <ul class="principles">
+          <li>
+            <span class="principles__n">i.</span>
+            <h3 data-i18n="office.v1t">Técnica</h3>
+            <p data-i18n="office.v1d">Análise cuidadosa de cada caso, com fundamento e estratégia.</p>
+          </li>
+          <li>
+            <span class="principles__n">ii.</span>
+            <h3 data-i18n="office.v2t">Clareza</h3>
+            <p data-i18n="office.v2d">Você entende cada passo, os riscos e as alternativas, sem juridiquês.</p>
+          </li>
+          <li>
+            <span class="principles__n">iii.</span>
+            <h3 data-i18n="office.v3t">Prevenção</h3>
+            <p data-i18n="office.v3d">Organizar antes evita conflitos, custos e desgastes depois.</p>
+          </li>
+          <li>
+            <span class="principles__n">iv.</span>
+            <h3 data-i18n="office.v4t">Proximidade</h3>
+            <p data-i18n="office.v4d">Atendimento direto com os advogados responsáveis pelo seu caso.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== § 02 O símbolo ===== -->
+    <section class="sec sec--dark on-dark" id="simbolo" data-n="02" data-dark>
+      <div class="container grid symbol">
+        <div class="symbol__art">
+          <div class="sym" id="sym" data-state="">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <path class="sym__draw sym__sq" d="M0 0 H100 V100 H0 Z" pathLength="1"/>
+              <polygon class="sym__a" points="0,0 92,0 0,92"/>
+              <polygon class="sym__b" points="100,8 100,100 8,100"/>
+              <path class="sym__draw sym__cut" d="M-4 104 L104 -4" pathLength="1"/>
+              <path class="sym__draw sym__rise" d="M6 94 L94 6 M74 6 H94 V26" pathLength="1"/>
+            </svg>
+          </div>
+        </div>
+        <div class="symbol__content">
+          <p class="sec-head__meta" style="padding:0;margin-bottom:24px"><span class="sec-head__n num">§ 02</span><span class="label" data-i18n="symbol.eyebrow">A marca</span></p>
+          <h2 class="title" data-i18n="symbol.title">O que diz o <em>símbolo</em></h2>
+          <p class="symbol__lead" data-i18n="symbol.lead">Pensado para dizer, em silêncio, quem somos e o que fazemos.</p>
+          <p class="symbol__hint" data-i18n="symbol.hint">Selecione cada item para vê-lo no símbolo.</p>
+          <ul class="sym-list">
+            <li><button type="button" class="sym-item" data-part="corte" aria-pressed="false" aria-controls="sym">
+              <span class="sym-item__n">01</span>
+              <span><span class="sym-item__t" data-i18n="symbol.1t">O corte</span><span class="sym-item__d" data-i18n="symbol.1d">A diagonal é o sobrenome. E “corte” é também o tribunal, onde o advogado atua.</span></span>
+            </button></li>
+            <li><button type="button" class="sym-item" data-part="quadrado" aria-pressed="false" aria-controls="sym">
+              <span class="sym-item__n">02</span>
+              <span><span class="sym-item__t" data-i18n="symbol.2t">O quadrado</span><span class="sym-item__d" data-i18n="symbol.2d">A forma mais estável: estrutura, firmeza e lados iguais, como todos perante a lei.</span></span>
+            </button></li>
+            <li><button type="button" class="sym-item" data-part="partes" aria-pressed="false" aria-controls="sym">
+              <span class="sym-item__n">03</span>
+              <span><span class="sym-item__t" data-i18n="symbol.3t">As duas partes</span><span class="sym-item__d" data-i18n="symbol.3d">Os dois lados de toda disputa. Separados, ainda formam um quadrado: o equilíbrio.</span></span>
+            </button></li>
+            <li><button type="button" class="sym-item" data-part="subida" aria-pressed="false" aria-controls="sym">
+              <span class="sym-item__n">04</span>
+              <span><span class="sym-item__t" data-i18n="symbol.4t">A subida</span><span class="sym-item__d" data-i18n="symbol.4d">A diagonal vai de baixo para cima, como quem avança. Um jeito discreto de dizer resolução.</span></span>
+            </button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 03 Áreas ===== -->
+    <section class="sec" id="areas" data-n="03">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 03</span><span class="label" data-i18n="areas.eyebrow">Áreas de atuação</span></p>
+          <h2 class="title sec-head__title" data-i18n="areas.title">Como podemos <em>ajudar</em></h2>
+          <p class="sec-head__sub" data-i18n="areas.sub">5 áreas de atuação e 10 frentes de trabalho, do consultivo ao contencioso.</p>
+        </header>
+
+        <div class="grid areas" id="areas-ui">
+          <div class="areas__nav">
+            <div class="areas__scroller" id="areas-scroller">
+              <div class="areas__track" id="areas-track" role="tablist" aria-orientation="vertical" aria-label="Áreas de atuação" data-i18n-aria="areas.eyebrow">
+                <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" class="areas__tab"><span class="areas__num">01</span><span data-i18n="a1.t">Tributário e Patrimonial</span></button>
+                <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" class="areas__tab"><span class="areas__num">02</span><span data-i18n="a2.t">Contencioso Cível e Empresarial</span></button>
+                <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" class="areas__tab"><span class="areas__num">03</span><span data-i18n="a3.t">Direito Imobiliário</span></button>
+                <button type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1" class="areas__tab"><span class="areas__num">04</span><span data-i18n="a4.t">Direito Digital</span></button>
+                <button type="button" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1" class="areas__tab"><span class="areas__num">05</span><span data-i18n="a5.t">Direito do Trabalho</span></button>
+                <div class="areas__active" id="areas-active" aria-hidden="true">
+                  <span class="areas__tab"><span class="areas__num">01</span><span data-i18n="a1.t">Tributário e Patrimonial</span></span>
+                  <span class="areas__tab"><span class="areas__num">02</span><span data-i18n="a2.t">Contencioso Cível e Empresarial</span></span>
+                  <span class="areas__tab"><span class="areas__num">03</span><span data-i18n="a3.t">Direito Imobiliário</span></span>
+                  <span class="areas__tab"><span class="areas__num">04</span><span data-i18n="a4.t">Direito Digital</span></span>
+                  <span class="areas__tab"><span class="areas__num">05</span><span data-i18n="a5.t">Direito do Trabalho</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="areas__panels">
+            <div role="tabpanel" id="panel-1" aria-labelledby="tab-1" class="panel is-active" tabindex="0">
+              <span class="panel__big" aria-hidden="true">01</span>
+              <h3 class="panel__title" data-i18n="a1.t">Tributário e Patrimonial</h3>
+              <p class="panel__desc" data-i18n="a1.d">Análise tributária e organização do patrimônio familiar e empresarial, com visão de longo prazo.</p>
+              <ol class="fronts">
+                <li><span class="fronts__n num">1.01</span><div><h4 data-i18n="a1.f1t">Direito tributário</h4><p data-i18n="a1.f1d">Análise da carga tributária, defesas administrativas e judiciais e revisão de cobranças.</p></div></li>
+                <li><span class="fronts__n num">1.02</span><div><h4 data-i18n="a1.f2t">Planejamento sucessório e patrimonial</h4><p data-i18n="a1.f2d">Organização do patrimônio e da sucessão, incluindo holdings familiares e doações.</p></div></li>
+              </ol>
+            </div>
+
+            <div role="tabpanel" id="panel-2" aria-labelledby="tab-2" class="panel" tabindex="0">
+              <span class="panel__big" aria-hidden="true">02</span>
+              <h3 class="panel__title" data-i18n="a2.t">Contencioso Cível e Empresarial</h3>
+              <p class="panel__desc" data-i18n="a2.d">Condução de processos judiciais e estratégias de defesa em demandas cíveis e empresariais.</p>
+              <ol class="fronts">
+                <li><span class="fronts__n num">2.01</span><div><h4 data-i18n="a2.f1t">Contencioso cível</h4><p data-i18n="a2.f1d">Ações envolvendo contratos, cobranças, indenizações e responsabilidade civil.</p></div></li>
+                <li><span class="fronts__n num">2.02</span><div><h4 data-i18n="a2.f2t">Contencioso empresarial</h4><p data-i18n="a2.f2d">Disputas contratuais e societárias entre empresas, sócios e parceiros comerciais.</p></div></li>
+              </ol>
+            </div>
+
+            <div role="tabpanel" id="panel-3" aria-labelledby="tab-3" class="panel" tabindex="0">
+              <span class="panel__big" aria-hidden="true">03</span>
+              <h3 class="panel__title" data-i18n="a3.t">Direito Imobiliário</h3>
+              <p class="panel__desc" data-i18n="a3.d">Assessoria jurídica em empreendimentos e operações imobiliárias, da estruturação ao registro.</p>
+              <ol class="fronts">
+                <li><span class="fronts__n num">3.01</span><div><h4 data-i18n="a3.f1t">Incorporações</h4><p data-i18n="a3.f1d">Estruturação jurídica do empreendimento, documentação e registro da incorporação.</p></div></li>
+                <li><span class="fronts__n num">3.02</span><div><h4 data-i18n="a3.f2t">Loteamentos</h4><p data-i18n="a3.f2d">Aprovação, regularização e contratos de loteamentos, com acompanhamento até o registro.</p></div></li>
+              </ol>
+            </div>
+
+            <div role="tabpanel" id="panel-4" aria-labelledby="tab-4" class="panel" tabindex="0">
+              <span class="panel__big" aria-hidden="true">04</span>
+              <h3 class="panel__title" data-i18n="a4.t">Direito Digital</h3>
+              <p class="panel__desc" data-i18n="a4.d">Assessoria jurídica a pessoas e empresas no ambiente digital, da prevenção à reparação de danos.</p>
+              <ol class="fronts">
+                <li><span class="fronts__n num">4.01</span><div><h4 data-i18n="a4.f1t">Consultoria em direito digital e proteção de dados</h4><p data-i18n="a4.f1d">Adequação à LGPD, políticas de privacidade, termos de uso e orientação sobre operações digitais.</p></div></li>
+                <li><span class="fronts__n num">4.02</span><div><h4 data-i18n="a4.f2t">Responsabilidade civil na internet</h4><p data-i18n="a4.f2d">Atuação em casos de danos causados on-line, como conteúdo ofensivo, perfis falsos e vazamento de dados.</p></div></li>
+              </ol>
+            </div>
+
+            <div role="tabpanel" id="panel-5" aria-labelledby="tab-5" class="panel" tabindex="0">
+              <span class="panel__big" aria-hidden="true">05</span>
+              <h3 class="panel__title" data-i18n="a5.t">Direito do Trabalho</h3>
+              <p class="panel__desc" data-i18n="a5.d">Atuação preventiva e contenciosa nas relações de trabalho, com foco em segurança jurídica e redução de riscos.</p>
+              <ol class="fronts">
+                <li><span class="fronts__n num">5.01</span><div><h4 data-i18n="a5.f1t">Consultivo trabalhista estratégico</h4><p data-i18n="a5.f1d">Orientação preventiva sobre contratações, rotinas, políticas internas e desligamentos.</p></div></li>
+                <li><span class="fronts__n num">5.02</span><div><h4 data-i18n="a5.f2t">Contencioso trabalhista</h4><p data-i18n="a5.f2d">Condução de reclamações trabalhistas, da audiência à fase recursal.</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 04 Para quem ===== -->
+    <section class="sec sec--paper" id="para-quem" data-n="04">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 04</span><span class="label" data-i18n="who.eyebrow">Para quem</span></p>
+          <h2 class="title sec-head__title" data-i18n="who.title">Para você, sua família <em>e sua empresa</em></h2>
+        </header>
+
+        <div class="who">
+          <article class="who__col">
+            <p class="label" data-i18n="who.p.label">Pessoas e famílias</p>
+            <h3 data-i18n="who.p.title">Segurança para o que é seu</h3>
+            <ul>
+              <li data-i18n="who.p.1">Definir em vida como o patrimônio será dividido, com testamento, doação ou holding familiar</li>
+              <li data-i18n="who.p.2">Revisar cobranças e tributos que parecem indevidos</li>
+              <li data-i18n="who.p.3">Agir diante de conteúdo ofensivo, perfil falso ou vazamento de dados</li>
+              <li data-i18n="who.p.4">Entender seus direitos em contratos, indenizações e relações de trabalho</li>
+            </ul>
+          </article>
+          <article class="who__col who__col--dark on-dark">
+            <p class="label" data-i18n="who.c.label">Empresas e empreendedores</p>
+            <h3 data-i18n="who.c.title">Decisões com menos risco</h3>
+            <ul>
+              <li data-i18n="who.c.1">Análise da carga tributária e defesa em autuações</li>
+              <li data-i18n="who.c.2">Rotinas trabalhistas, contratações e desligamentos com orientação preventiva</li>
+              <li data-i18n="who.c.3">Adequação à LGPD, políticas de privacidade e termos de uso</li>
+              <li data-i18n="who.c.4">Disputas societárias e contratuais, incorporações e loteamentos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 05 Atendimento ===== -->
+    <section class="sec" id="atendimento" data-n="05">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 05</span><span class="label" data-i18n="how.eyebrow">Atendimento</span></p>
+          <h2 class="title sec-head__title" data-i18n="how.title">Como funciona, <em>do primeiro contato</em> ao acompanhamento</h2>
+          <p class="sec-head__sub" data-i18n="how.sub">Presencial ou on-line, sempre mediante agendamento.</p>
+        </header>
+
+        <ol class="steps" id="steps">
+          <li class="steps__rule" aria-hidden="true"><i></i></li>
+          <li class="steps__item">
+            <span class="steps__n num">01</span>
+            <h3 data-i18n="how.1t">Contato</h3>
+            <p data-i18n="how.1d">Pelo WhatsApp ou e-mail, você conta brevemente a situação e sugere um horário.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__n num">02</span>
+            <h3 data-i18n="how.2t">Conversa inicial</h3>
+            <p data-i18n="how.2d">Uma reunião, presencial ou por vídeo, para entender o caso e os documentos envolvidos.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__n num">03</span>
+            <h3 data-i18n="how.3t">Estratégia e proposta</h3>
+            <p data-i18n="how.3d">Você recebe por escrito o caminho recomendado, o escopo do trabalho e os honorários.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__n num">04</span>
+            <h3 data-i18n="how.4t">Acompanhamento</h3>
+            <p data-i18n="how.4d">Atualizações claras a cada etapa, com contato direto com os advogados responsáveis.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== § 06 Equipe ===== -->
+    <section class="sec sec--paper" id="equipe" data-n="06">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 06</span><span class="label" data-i18n="team.eyebrow">Equipe</span></p>
+          <h2 class="title sec-head__title" data-i18n="team.title">Quem cuida do <em>seu caso</em></h2>
+        </header>
+
+        <div class="team">
+          <figure class="person">
+            <!-- Para usar foto: <img src="assets/joao-pedro.jpg" alt="" width="800" height="1000"> dentro de .person__photo -->
+            <div class="person__photo" aria-hidden="true"><span>JPC</span></div>
+            <figcaption>
+              <h3>João Pedro Corte</h3>
+              <div class="person__meta"><p class="person__oab num">OAB/SP 510.434</p><p class="person__role" data-i18n="team.role">Advogado</p></div>
+            </figcaption>
+          </figure>
+          <figure class="person">
+            <!-- Para usar foto: <img src="assets/guilherme.jpg" alt="" width="800" height="1000"> dentro de .person__photo -->
+            <div class="person__photo" aria-hidden="true"><span>GDL</span></div>
+            <figcaption>
+              <h3>Guilherme Gomes Dalle Luche</h3>
+              <div class="person__meta"><p class="person__oab num">OAB/SP 492.737</p><p class="person__role" data-i18n="team.role">Advogado</p></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 07 Notas de Corte ===== -->
+    <section class="sec" id="notas" data-n="07">
+      <div class="container grid notes">
+        <div class="notes__text">
+          <p class="sec-head__meta" style="padding:0"><span class="sec-head__n num">§ 07</span><span class="label" data-i18n="notes.eyebrow">Notas de Corte</span></p>
+          <h2 class="title" data-i18n="notes.title">Direito explicado em <em>poucas linhas</em></h2>
+          <p class="notes__p" data-i18n="notes.p">Uma série de notas curtas sobre dúvidas comuns do dia a dia. Conteúdo informativo, que não substitui a análise de um caso concreto.</p>
+          <a class="link-arrow" href="https://www.instagram.com/jpcorte.adv/" target="_blank" rel="noopener" data-i18n="notes.ig">Acompanhe no Instagram</a>
+        </div>
+
+        <div class="notes__card">
+          <div class="note" id="note">
+            <div class="note__inner">
+              <div class="note__face note__front">
+                <div class="note__top">
+                  <svg class="note__mark"><use href="#mark"/></svg>
+                  <p class="note__num"><span data-i18n="notes.series">Notas de Corte</span><em>nº 01</em></p>
+                </div>
+                <h3 class="note__q" data-i18n="notes.q">Se algo acontecer com você, <em>quem fica com o quê?</em></h3>
+                <p class="note__small" data-i18n="notes.qd">Sem planejamento, quem decide é a lei, e nem sempre do jeito que a sua família gostaria.</p>
+                <button class="note__btn" type="button" data-flip>
+                  <span data-i18n="notes.flip">Virar para entender</span>
+                  <span aria-hidden="true">⟶</span>
+                </button>
+              </div>
+              <div class="note__face note__back">
+                <div class="note__top">
+                  <svg class="note__mark"><use href="#mark"/></svg>
+                  <p class="note__num"><span data-i18n="notes.series">Notas de Corte</span><em>nº 01</em></p>
+                </div>
+                <h3 class="note__q" data-i18n="notes.a">É possível decidir isso em vida.</h3>
+                <span class="note__rule"></span>
+                <p class="note__small" data-i18n="notes.ad">Com testamento, doação ou holding familiar, você define com antecedência como os bens serão divididos. Isso evita conflitos e desgastes no futuro.</p>
+                <p class="note__legal"><span data-i18n="notes.legal">Base legal</span> Código Civil · EC 132/2023</p>
+                <button class="note__btn" type="button" data-flip>
+                  <span aria-hidden="true">⟵</span>
+                  <span data-i18n="notes.back">Voltar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 08 FAQ ===== -->
+    <section class="sec sec--paper faq" id="faq" data-n="08">
+      <div class="container">
+        <header class="grid sec-head">
+          <p class="sec-head__meta"><span class="sec-head__n num">§ 08</span><span class="label" data-i18n="faq.eyebrow">Dúvidas frequentes</span></p>
+          <h2 class="title sec-head__title" data-i18n="faq.title">Antes de <em>conversarmos</em></h2>
+        </header>
+        <div class="grid">
+          <div class="faq__list">
+            <details name="faq">
+              <summary><span class="faq__n">a.</span><span data-i18n="faq.1q">Como faço o primeiro contato?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__a"><p data-i18n="faq.1a">Envie uma mensagem pelo WhatsApp ou e-mail com um breve resumo da situação. Retornamos para agendar uma conversa, presencial ou on-line.</p></div>
+            </details>
+            <details name="faq">
+              <summary><span class="faq__n">b.</span><span data-i18n="faq.2q">O atendimento pode ser totalmente on-line?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__a"><p data-i18n="faq.2a">Sim. Reuniões por videochamada, envio de documentos digitais e assinatura eletrônica permitem conduzir boa parte dos casos sem deslocamento.</p></div>
+            </details>
+            <details name="faq">
+              <summary><span class="faq__n">c.</span><span data-i18n="faq.3q">Vocês atendem pessoas físicas e empresas?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__a"><p data-i18n="faq.3a">Sim. As cinco áreas de atuação atendem tanto pessoas e famílias quanto empresas, sócios e empreendedores.</p></div>
+            </details>
+            <details name="faq">
+              <summary><span class="faq__n">d.</span><span data-i18n="faq.4q">Como são definidos os honorários?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__a"><p data-i18n="faq.4a">Depois da conversa inicial, apresentamos uma proposta por escrito com o escopo do trabalho e os honorários, observando a tabela da OAB/SP. Nada é contratado sem a sua concordância.</p></div>
+            </details>
+            <details name="faq">
+              <summary><span class="faq__n">e.</span><span data-i18n="faq.5q">As informações que eu compartilhar são sigilosas?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__a"><p data-i18n="faq.5a">Sim. Tudo o que for compartilhado é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e tratado conforme a LGPD.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== § 09 Contato ===== -->
+    <section class="sec sec--dark on-dark" id="contato" data-n="09" data-dark>
+      <div class="container">
+        <p class="sec-head__meta" style="padding:0"><span class="sec-head__n num">§ 09</span><span class="label" data-i18n="contact.eyebrow">Contato</span></p>
+        <div class="grid">
+          <h2 class="title contact__title" data-i18n="contact.title">Vamos conversar sobre o <em>seu caso?</em></h2>
+
+          <div class="contact__info">
+            <p class="contact__lead" data-i18n="contact.lead">Atendimento presencial e on-line, mediante agendamento.</p>
+            <ul class="contact__list">
+              <li><a class="crow" data-wa href="https://wa.me/5519978280024" target="_blank" rel="noopener"><span class="crow__k">WhatsApp</span><span class="crow__v num">+55 (19) 97828-0024</span><span class="crow__arrow" aria-hidden="true">↗</span></a></li>
+              <li><a class="crow" href="mailto:jpcorte.adv@gmail.com"><span class="crow__k" data-i18n="contact.email">E-mail</span><span class="crow__v">jpcorte.adv@gmail.com</span><span class="crow__arrow" aria-hidden="true">↗</span></a></li>
+              <li><a class="crow" href="https://www.instagram.com/jpcorte.adv/" target="_blank" rel="noopener"><span class="crow__k">Instagram</span><span class="crow__v">@jpcorte.adv</span><span class="crow__arrow" aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+
+          <form class="form" id="form" novalidate>
+            <p class="form__title" data-i18n="form.title">Conte brevemente o que você precisa</p>
+            <label class="field">
+              <span data-i18n="form.name">Nome</span>
+              <input type="text" name="name" autocomplete="name" enterkeyhint="next" required>
+            </label>
+            <label class="field">
+              <span data-i18n="form.area">Área</span>
+              <select name="area">
+                <option value="" data-i18n="form.areaNone">Não sei / prefiro explicar</option>
+                <option data-i18n="a1.t">Tributário e Patrimonial</option>
+                <option data-i18n="a2.t">Contencioso Cível e Empresarial</option>
+                <option data-i18n="a3.t">Direito Imobiliário</option>
+                <option data-i18n="a4.t">Direito Digital</option>
+                <option data-i18n="a5.t">Direito do Trabalho</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-i18n="form.msg">Mensagem</span>
+              <textarea name="message" rows="4" enterkeyhint="send" required></textarea>
+            </label>
+            <p class="form__error" id="form-error" role="alert" hidden data-i18n="form.error">Preencha seu nome e uma breve mensagem.</p>
+            <div class="form__actions">
+              <button class="btn btn--cream" type="submit" value="wa"><span data-i18n="form.sendWa">Enviar pelo WhatsApp</span><span class="btn__arrow" aria-hidden="true">→</span></button>
+              <button class="btn btn--ghost" type="submit" value="mail" data-i18n="form.sendMail">Enviar por e-mail</button>
+            </div>
+            <p class="form__note" data-i18n="form.note">Sua mensagem abre no seu WhatsApp ou e-mail para você revisar antes de enviar. Não guardamos dados neste site.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <svg class="brand__mark"><use href="#mark"/></svg>
+          <div>
+            <p class="footer__name">J. P. Corte Advocacia</p>
+            <p class="footer__oab num">João Pedro Corte · OAB/SP 510.434<br>Guilherme Gomes Dalle Luche · OAB/SP 492.737</p>
+          </div>
+        </div>
+        <p class="footer__disclaimer" data-i18n="footer.disc">Conteúdo de caráter exclusivamente informativo, em conformidade com o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021.</p>
+        <a class="link-arrow footer__top-link" href="#inicio" data-i18n="footer.top">Voltar ao início</a>
+      </div>
+      <p class="footer__word" aria-hidden="true">J. P. Corte</p>
+      <div class="footer__bottom">
+        <span>© <span id="year" class="num">2026</span> J. P. Corte Advocacia</span>
+        <span data-i18n="footer.where">Atendimento presencial e on-line</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="wa-float" data-wa href="https://wa.me/5519978280024" target="_blank" rel="noopener" aria-label="WhatsApp" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+  </a>
+
+  <script>
+/* =========================================================
+   J. P. Corte Advocacia — interações
+   ========================================================= */
+(() => {
+  "use strict";
+
+  const WA_NUMBER = "5519978280024";
+  const EMAIL = "jpcorte.adv@gmail.com";
+  const mqReduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const reduceMotion = () => mqReduce.matches;
+
+  /* ---------- Traduções (o português fica no próprio HTML) ---------- */
+  const EN = {
+    "skip": "Skip to content",
+    "nav.office": "The firm",
+    "nav.areas": "Practice areas",
+    "nav.how": "How we work",
+    "nav.team": "Team",
+    "nav.notes": "Notas de Corte",
+    "nav.contact": "Contact",
+    "cta.short": "Book a meeting",
+    "cta.whatsapp": "Talk on WhatsApp",
+    "aria.home": "J. P. Corte Advocacia, home",
+    "aria.nav": "Main",
+
+    "hero.eyebrow": "Law firm · Advisory and litigation",
+    "hero.title": "Law with <em>clarity</em>, so you can decide with confidence.",
+    "hero.lead": "Technical, close legal guidance for individuals, families and companies, from preventing risks to handling lawsuits. In person and online, by appointment.",
+    "hero.secondary": "Explore practice areas",
+    "hero.stat1": "practice areas",
+    "hero.stat2": "service lines",
+
+    "office.eyebrow": "The firm",
+    "office.title": "A practice built to <em>prevent</em> and, when needed, <em>resolve</em>.",
+    "office.p1": "J. P. Corte Advocacia works across five areas of law, with ten service lines, offering strategic legal solutions for both preventing and resolving disputes.",
+    "office.p2": "Our commitment is to provide sound, technical legal guidance tailored to each client’s needs, in plain language and with close follow-up at every stage.",
+    "office.v1t": "Rigor",
+    "office.v1d": "Careful analysis of every case, grounded in law and strategy.",
+    "office.v2t": "Clarity",
+    "office.v2d": "You understand every step, the risks and the alternatives, without legalese.",
+    "office.v3t": "Prevention",
+    "office.v3d": "Getting organized early avoids disputes, costs and strain later.",
+    "office.v4t": "Closeness",
+    "office.v4d": "Direct contact with the lawyers responsible for your case.",
+
+    "symbol.eyebrow": "The brand",
+    "symbol.title": "What the <em>symbol</em> says",
+    "symbol.lead": "Designed to say, quietly, who we are and what we do.",
+    "symbol.hint": "Select each item to see it in the symbol.",
+    "symbol.1t": "The cut",
+    "symbol.1d": "The diagonal is the surname. And “corte” is also Portuguese for court, where lawyers work.",
+    "symbol.2t": "The square",
+    "symbol.2d": "The most stable shape: structure, firmness and equal sides, as everyone is equal before the law.",
+    "symbol.3t": "The two parties",
+    "symbol.3d": "The two sides of every dispute. Apart, they still form a square: balance.",
+    "symbol.4t": "The rise",
+    "symbol.4d": "The diagonal runs upward, like someone moving forward. A quiet way of saying resolution.",
+
+    "areas.eyebrow": "Practice areas",
+    "areas.title": "How we can <em>help</em>",
+    "areas.sub": "5 practice areas and 10 service lines, from advisory work to litigation.",
+    "a1.t": "Tax and Estate Planning",
+    "a1.d": "Tax analysis and organization of family and business assets, with a long-term view.",
+    "a1.f1t": "Tax law",
+    "a1.f1d": "Tax burden analysis, administrative and judicial defense, and review of tax assessments.",
+    "a1.f2t": "Succession and estate planning",
+    "a1.f2d": "Organizing assets and succession, including family holding companies and gifts.",
+    "a2.t": "Civil and Business Litigation",
+    "a2.d": "Handling lawsuits and defense strategies in civil and business disputes.",
+    "a2.f1t": "Civil litigation",
+    "a2.f1d": "Cases involving contracts, debt collection, damages and civil liability.",
+    "a2.f2t": "Business litigation",
+    "a2.f2d": "Contractual and corporate disputes between companies, partners and business associates.",
+    "a3.t": "Real Estate Law",
+    "a3.d": "Legal advice on real estate projects and transactions, from structuring to registration.",
+    "a3.f1t": "Property developments",
+    "a3.f1d": "Legal structuring of the development, documentation and registration with the property registry.",
+    "a3.f2t": "Land subdivisions",
+    "a3.f2d": "Approval, regularization and contracts for land subdivisions, through to registration.",
+    "a4.t": "Digital Law",
+    "a4.d": "Legal advice for individuals and companies in the digital environment, from prevention to redress.",
+    "a4.f1t": "Digital law and data protection advisory",
+    "a4.f1d": "LGPD compliance, privacy policies, terms of use and guidance on digital operations.",
+    "a4.f2t": "Online civil liability",
+    "a4.f2d": "Cases of harm caused online, such as offensive content, fake profiles and data leaks.",
+    "a5.t": "Labor Law",
+    "a5.d": "Preventive and litigation work in employment relationships, focused on legal certainty and risk reduction.",
+    "a5.f1t": "Strategic labor advisory",
+    "a5.f1d": "Preventive guidance on hiring, routines, internal policies and terminations.",
+    "a5.f2t": "Labor litigation",
+    "a5.f2d": "Handling labor claims, from the hearing through the appeal stage.",
+
+    "who.eyebrow": "Who we serve",
+    "who.title": "For you, your family <em>and your business</em>",
+    "who.p.label": "Individuals and families",
+    "who.p.title": "Security for what is yours",
+    "who.p.1": "Decide during your lifetime how your estate will be divided, through a will, gifts or a family holding company",
+    "who.p.2": "Review charges and taxes that seem undue",
+    "who.p.3": "Take action against offensive content, fake profiles or data leaks",
+    "who.p.4": "Understand your rights in contracts, damages claims and employment",
+    "who.c.label": "Companies and entrepreneurs",
+    "who.c.title": "Decisions with less risk",
+    "who.c.1": "Tax burden analysis and defense against tax assessments",
+    "who.c.2": "Preventive guidance on labor routines, hiring and terminations",
+    "who.c.3": "LGPD compliance, privacy policies and terms of use",
+    "who.c.4": "Corporate and contractual disputes, property developments and land subdivisions",
+
+    "how.eyebrow": "How we work",
+    "how.title": "How it works, <em>from first contact</em> to follow-up",
+    "how.sub": "In person or online, always by appointment.",
+    "how.1t": "Contact",
+    "how.1d": "By WhatsApp or email, briefly describe your situation and suggest a time.",
+    "how.2t": "First meeting",
+    "how.2d": "A meeting, in person or by video, to understand the case and the documents involved.",
+    "how.3t": "Strategy and proposal",
+    "how.3d": "You receive in writing the recommended approach, the scope of work and the fees.",
+    "how.4t": "Follow-up",
+    "how.4d": "Clear updates at every stage, with direct contact with the lawyers in charge.",
+
+    "team.eyebrow": "Team",
+    "team.title": "Who takes care of <em>your case</em>",
+    "team.role": "Attorney",
+
+    "notes.eyebrow": "Notas de Corte",
+    "notes.title": "Law explained in <em>a few lines</em>",
+    "notes.p": "A series of short notes on common everyday questions. Informational content that does not replace the analysis of a specific case.",
+    "notes.ig": "Follow on Instagram",
+    "notes.series": "Notas de Corte",
+    "notes.q": "If something happens to you, <em>who gets what?</em>",
+    "notes.qd": "Without planning, the law decides, and not always the way your family would like.",
+    "notes.flip": "Turn to understand",
+    "notes.a": "You can decide this during your lifetime.",
+    "notes.ad": "With a will, gifts or a family holding company, you define in advance how your assets will be divided. This avoids disputes and strain in the future.",
+    "notes.legal": "Legal basis",
+    "notes.back": "Back",
+
+    "faq.eyebrow": "Frequently asked questions",
+    "faq.title": "Before we <em>talk</em>",
+    "faq.1q": "How do I get in touch?",
+    "faq.1a": "Send a message by WhatsApp or email with a short summary of your situation. We will get back to you to schedule a meeting, in person or online.",
+    "faq.2q": "Can everything be handled online?",
+    "faq.2a": "Yes. Video calls, digital documents and electronic signatures let us handle most cases without you having to travel.",
+    "faq.3q": "Do you work with individuals and companies?",
+    "faq.3a": "Yes. All five practice areas serve individuals and families as well as companies, partners and entrepreneurs.",
+    "faq.4q": "How are fees set?",
+    "faq.4a": "After the first meeting, we present a written proposal with the scope of work and the fees, in line with the São Paulo Bar (OAB/SP) fee schedule. Nothing is engaged without your agreement.",
+    "faq.5q": "Is the information I share confidential?",
+    "faq.5a": "Yes. Everything you share is protected by attorney–client privilege under the Brazilian Bar Statute and handled in accordance with the LGPD.",
+
+    "contact.eyebrow": "Contact",
+    "contact.title": "Shall we talk about <em>your case?</em>",
+    "contact.lead": "In person and online, by appointment.",
+    "contact.email": "Email",
+    "form.title": "Tell us briefly what you need",
+    "form.name": "Name",
+    "form.area": "Area",
+    "form.areaNone": "Not sure / I’d rather explain",
+    "form.msg": "Message",
+    "form.error": "Please enter your name and a short message.",
+    "form.sendWa": "Send via WhatsApp",
+    "form.sendMail": "Send via email",
+    "form.note": "Your message opens in your WhatsApp or email app so you can review it before sending. This site does not store any data.",
+
+    "footer.disc": "Content of an exclusively informational nature, in accordance with the OAB Code of Ethics and Discipline and Provision No. 205/2021.",
+    "footer.top": "Back to top",
+    "footer.where": "In person and online"
+  };
+
+  const META = {
+    pt: {
+      title: document.title,
+      desc: document.querySelector('meta[name="description"]').content,
+      wa: "Olá! Vim pelo site da J. P. Corte Advocacia e gostaria de agendar uma conversa.",
+      htmlLang: "pt-BR",
+      menuOpen: "Abrir menu", menuClose: "Fechar menu"
+    },
+    en: {
+      title: "J. P. Corte Advocacia | Law firm in Brazil",
+      desc: "J. P. Corte Advocacia: Tax and Estate Planning, Civil and Business Litigation, Real Estate, Digital and Labor Law. In person and online, by appointment.",
+      wa: "Hello! I found J. P. Corte Advocacia’s website and would like to schedule a meeting.",
+      htmlLang: "en",
+      menuOpen: "Open menu", menuClose: "Close menu"
+    }
+  };
+
+  /* ---------- Hero: cópia para a camada recortada ----------
+     Feita antes do i18n, a partir do HTML original em português. */
+  const hero = document.getElementById("inicio");
+  const heroBase = hero.querySelector(".hero__layer--base .hero__inner");
+  const heroCut = hero.querySelector(".hero__layer--cut");
+  const heroClone = heroBase.cloneNode(true);
+  heroClone.querySelectorAll("[id]").forEach(el => el.removeAttribute("id"));
+  heroClone.querySelectorAll("h1").forEach(h => {
+    const d = document.createElement("p");
+    d.className = h.className; d.innerHTML = h.innerHTML;
+    [...h.attributes].forEach(a => a.name.startsWith("data-") && d.setAttribute(a.name, a.value));
+    h.replaceWith(d);
+  });
+  heroCut.appendChild(heroClone);
+
+  const i18nEls = [...document.querySelectorAll("[data-i18n]")];
+  const PT = new Map(i18nEls.map(el => [el, el.innerHTML]));
+  const ariaEls = [...document.querySelectorAll("[data-i18n-aria]")];
+  const PT_ARIA = new Map(ariaEls.map(el => [el, el.getAttribute("aria-label")]));
+  let lang = "pt";
+
+  const burger = document.getElementById("burger");
+  const nav = document.getElementById("nav");
+  const langListeners = [];
+
+  const waLink = text => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+
+  function setLang(next) {
+    lang = next === "en" ? "en" : "pt";
+    i18nEls.forEach(el => {
+      const key = el.dataset.i18n;
+      el.innerHTML = lang === "en" && EN[key] ? EN[key] : PT.get(el);
+    });
+    ariaEls.forEach(el => {
+      const key = el.dataset.i18nAria;
+      el.setAttribute("aria-label", lang === "en" && EN[key] ? EN[key] : PT_ARIA.get(el));
+    });
+    const m = META[lang];
+    document.documentElement.lang = m.htmlLang;
+    document.title = m.title;
+    document.querySelector('meta[name="description"]').content = m.desc;
+    document.querySelectorAll("[data-wa]").forEach(a => (a.href = waLink(m.wa)));
+    document.querySelectorAll(".lang__btn").forEach(b => {
+      const on = b.dataset.lang === lang;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on);
+    });
+    burger.setAttribute("aria-label", nav.classList.contains("is-open") ? m.menuClose : m.menuOpen);
+    try { localStorage.setItem("jpc-lang", lang); } catch (_) {}
+    langListeners.forEach(fn => fn());
+  }
+
+  document.querySelectorAll(".lang__btn").forEach(b =>
+    b.addEventListener("click", () => setLang(b.dataset.lang))
+  );
+
+  /* ---------- Menu mobile ---------- */
+  function toggleMenu(open) {
+    nav.classList.toggle("is-open", open);
+    document.body.classList.toggle("menu-open", open);
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? META[lang].menuClose : META[lang].menuOpen);
+  }
+  burger.addEventListener("click", () => toggleMenu(!nav.classList.contains("is-open")));
+  nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => toggleMenu(false)));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) { toggleMenu(false); burger.focus(); }
+  });
+
+  /* ---------- Cabeçalho, botão flutuante ---------- */
+  const header = document.getElementById("topo");
+  const waFloat = document.querySelector(".wa-float");
+  let ticking = false;
+  const darkZones = [...document.querySelectorAll("[data-dark], .footer")];
+  const onScroll = () => {
+    ticking = false;
+    const y = window.scrollY;
+    header.classList.toggle("is-scrolled", y > 24);
+    // material do cabeçalho acompanha o que está por baixo dele
+    const probe = header.offsetHeight / 2;
+    header.classList.toggle("is-over-dark", darkZones.some(z => {
+      const r = z.getBoundingClientRect();
+      return r.top <= probe && r.bottom >= probe;
+    }));
+    const showWa = y > hero.offsetHeight * 0.7;
+    waFloat.classList.toggle("is-visible", showWa);
+    waFloat.tabIndex = showWa ? 0 : -1;
+  };
+  window.addEventListener("scroll", () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  /* ---------- Índice lateral e item atual do menu ---------- */
+  const rail = document.getElementById("rail");
+  const railN = document.getElementById("rail-n");
+  const railLabel = document.getElementById("rail-label");
+  const navLinks = [...nav.querySelectorAll("a")];
+  const sections = [...document.querySelectorAll("main section[data-n]")];
+  let current = null;
+  const paintRail = () => {
+    if (!current) { rail.classList.remove("is-visible"); return; }
+    railN.textContent = "§ " + current.dataset.n;
+    railLabel.textContent = current.querySelector(".label").textContent;
+    rail.classList.add("is-visible");
+    rail.classList.toggle("is-dark", current.hasAttribute("data-dark"));
+  };
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) current = entry.target;
+      else if (current === entry.target && entry.boundingClientRect.top > 0) {
+        const i = sections.indexOf(entry.target);
+        current = i > 0 ? sections[i - 1] : null;
+      }
+    });
+    paintRail();
+    const id = current ? current.id : "";
+    navLinks.forEach(a => a.classList.toggle("is-current", a.getAttribute("href") === "#" + id));
+  }, { rootMargin: "-50% 0px -50% 0px" });
+  sections.forEach(s => secObs.observe(s));
+  langListeners.push(paintRail);
+
+  /* ---------- Hero: entrada (uma vez por visita) ---------- */
+  function splitWords(el) {
+    const walk = node => {
+      [...node.childNodes].forEach(n => {
+        if (n.nodeType === 1) { walk(n); return; }
+        if (n.nodeType !== 3) return;
+        const parts = n.textContent.split(/(\s+)/).filter(Boolean);
+        const frag = document.createDocumentFragment();
+        parts.forEach((p, idx) => {
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          const w = document.createElement("span"); w.className = "w";
+          const i = document.createElement("span"); i.className = "w__i"; i.textContent = p;
+          w.appendChild(i);
+          // pontuação colada ao elemento anterior (ex.: "<em>clareza</em>,") não pode quebrar a linha
+          const prev = n.previousSibling;
+          if (idx === 0 && prev && prev.nodeType === 1 && !prev.classList.contains("w")) {
+            const nw = document.createElement("span"); nw.className = "nw";
+            prev.replaceWith(nw); nw.append(prev, w);
+            return;
+          }
+          frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      });
+    };
+    walk(el);
+  }
+
+  // o traço acompanha a borda do campo: lê os pontos resolvidos em px
+  const probeA = hero.querySelector(".hero__probe--a");
+  const probeB = hero.querySelector(".hero__probe--b");
+  const heroLine = hero.querySelector(".hero__line line");
+  function placeHeroLine() {
+    heroLine.setAttribute("x1", probeA.offsetLeft); heroLine.setAttribute("y1", probeA.offsetTop);
+    heroLine.setAttribute("x2", probeB.offsetLeft); heroLine.setAttribute("y2", probeB.offsetTop);
+  }
+  new ResizeObserver(placeHeroLine).observe(hero);
+
+  function playHero() {
+    const titles = hero.querySelectorAll(".hero__title");
+    titles.forEach(splitWords);
+    // agrupa as palavras por linha e atribui atrasos que encolhem (onda, não metrônomo)
+    const steps = [80, 190, 280, 350, 405, 450];
+    const baseWords = [...titles[0].querySelectorAll(".w")];
+    const tops = [...new Set(baseWords.map(w => Math.round(w.offsetTop)))].sort((a, b) => a - b);
+    titles.forEach(t => {
+      t.querySelectorAll(".w").forEach((w, k) => {
+        const line = tops.indexOf(Math.round(baseWords[k].offsetTop));
+        w.firstChild.style.setProperty("--d", (steps[line] ?? 450) + "ms");
+      });
+    });
+    placeHeroLine();
+    void hero.offsetWidth;
+    hero.classList.add("is-playing", "is-played");
+    setTimeout(() => hero.classList.add("is-settled"), 2200);
+  }
+
+  /* ---------- Símbolo: cada item mostra sua parte ---------- */
+  const sym = document.getElementById("sym");
+  const symItems = [...document.querySelectorAll(".sym-item")];
+  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+  let pinned = "";
+  const showSym = state => { sym.dataset.state = state; };
+  symItems.forEach(btn => {
+    btn.addEventListener("click", () => {
+      pinned = pinned === btn.dataset.part ? "" : btn.dataset.part;
+      symItems.forEach(b => b.setAttribute("aria-pressed", b.dataset.part === pinned));
+      showSym(pinned);
+    });
+    btn.addEventListener("pointerenter", e => { if (e.pointerType === "mouse" && finePointer.matches) showSym(btn.dataset.part); });
+    btn.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") showSym(pinned); });
+  });
+
+  /* ---------- Abas das áreas ---------- */
+  const areasUI = document.getElementById("areas-ui");
+  const track = document.getElementById("areas-track");
+  const scroller = document.getElementById("areas-scroller");
+  const activeCopy = document.getElementById("areas-active");
+  const tabs = [...track.querySelectorAll('button[role="tab"]')];
+  let activeTab = tabs[0];
+
+  function placeIndicator() {
+    const t = activeTab;
+    const W = track.offsetWidth, H = track.offsetHeight;
+    const r = Math.max(0, W - t.offsetLeft - t.offsetWidth);
+    const b = Math.max(0, H - t.offsetTop - t.offsetHeight);
+    activeCopy.style.clipPath = `inset(${t.offsetTop}px ${r}px ${b}px ${t.offsetLeft}px)`;
+  }
+  const syncOrientation = () => {
+    track.setAttribute("aria-orientation", getComputedStyle(track).flexDirection === "row" ? "horizontal" : "vertical");
+  };
+
+  function selectTab(tab, viaKeyboard) {
+    // ações de teclado não animam: a troca é instantânea
+    if (viaKeyboard) areasUI.setAttribute("data-instant", ""); else areasUI.removeAttribute("data-instant");
+    activeTab = tab;
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).classList.toggle("is-active", on);
+    });
+    placeIndicator();
+    if (viaKeyboard) tab.focus();
+    if (scroller.scrollWidth > scroller.clientWidth) {
+      const left = tab.offsetLeft - (scroller.clientWidth - tab.offsetWidth) / 2;
+      scroller.scrollTo({ left, behavior: viaKeyboard || reduceMotion() ? "auto" : "smooth" });
+    }
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => selectTab(tab, false));
+    tab.addEventListener("keydown", e => {
+      const keys = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 };
+      if (e.key in keys) { e.preventDefault(); selectTab(tabs[(i + keys[e.key] + tabs.length) % tabs.length], true); }
+      else if (e.key === "Home") { e.preventDefault(); selectTab(tabs[0], true); }
+      else if (e.key === "End") { e.preventDefault(); selectTab(tabs[tabs.length - 1], true); }
+    });
+  });
+  // posição inicial sem transição
+  activeCopy.style.transition = "none";
+  placeIndicator(); syncOrientation();
+  requestAnimationFrame(() => requestAnimationFrame(() => { activeCopy.style.transition = ""; }));
+  new ResizeObserver(() => { placeIndicator(); syncOrientation(); }).observe(track);
+  langListeners.push(placeIndicator);
+
+  /* ---------- Linha do atendimento: desenha uma vez ---------- */
+  const steps = document.getElementById("steps");
+  if ("IntersectionObserver" in window) {
+    const stepObs = new IntersectionObserver((entries, obs) => {
+      if (entries.some(e => e.isIntersecting)) { steps.classList.add("is-drawn"); obs.disconnect(); }
+    }, { threshold: .35 });
+    stepObs.observe(steps);
+  } else steps.classList.add("is-drawn");
+
+  /* ---------- Cartão "Notas de Corte" ---------- */
+  const note = document.getElementById("note");
+  const faces = note.querySelectorAll(".note__face");
+  const syncFaces = () => {
+    const flipped = note.classList.contains("is-flipped");
+    faces[0].inert = flipped;
+    faces[1].inert = !flipped;
+  };
+  note.querySelectorAll("[data-flip]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      note.classList.toggle("is-flipped");
+      syncFaces();
+      const target = note.querySelector(note.classList.contains("is-flipped") ? ".note__back [data-flip]" : ".note__front [data-flip]");
+      target.focus({ preventScroll: true });
+    })
+  );
+  syncFaces();
+
+  /* ---------- Formulário: abre WhatsApp ou e-mail ---------- */
+  const form = document.getElementById("form");
+  const formError = document.getElementById("form-error");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const channel = e.submitter && e.submitter.value === "mail" ? "mail" : "wa";
+    const nameEl = form.elements.name, msgEl = form.elements.message;
+    const name = nameEl.value.trim();
+    const message = msgEl.value.trim();
+    const areaSel = form.elements.area;
+    const area = areaSel.selectedIndex === 0 ? "" : areaSel.options[areaSel.selectedIndex].text;
+
+    nameEl.setAttribute("aria-invalid", !name);
+    msgEl.setAttribute("aria-invalid", !message);
+    if (!name || !message) {
+      formError.hidden = false;
+      (name ? msgEl : nameEl).focus();
+      return;
+    }
+    formError.hidden = true;
+
+    const L = lang === "en"
+      ? { hi: `Hello! My name is ${name}.`, area: "Area", subj: `Contact via website: ${name}` }
+      : { hi: `Olá! Meu nome é ${name}.`, area: "Área", subj: `Contato pelo site: ${name}` };
+    const body = [L.hi, area ? `${L.area}: ${area}` : null, "", message].filter(l => l !== null).join("\n");
+
+    if (channel === "mail") {
+      window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(L.subj)}&body=${encodeURIComponent(body)}`;
+    } else {
+      window.open(waLink(body), "_blank", "noopener");
+    }
+  });
+  ["name", "message"].forEach(n => form.elements[n].addEventListener("input", e => {
+    if (e.target.value.trim()) e.target.removeAttribute("aria-invalid");
+  }));
+
+  /* ---------- Início ---------- */
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  let saved = null;
+  try { saved = localStorage.getItem("jpc-lang"); } catch (_) {}
+  const urlLang = new URLSearchParams(location.search).get("lang");
+  setLang(urlLang || saved || "pt");
+
+  // espera as fontes (no máximo ~1s) para medir as linhas do título corretamente
+  const fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+  Promise.race([fontsReady, new Promise(r => setTimeout(r, 1000))]).then(playHero);
+})();
+  </script>
+</body>
+</html>
